@@ -8,8 +8,6 @@ https://live.idnes.cz/slow/planespotting/playlist.m3u8
 https://live.idnes.cz/slow/vrsovice/playlist.m3u8
 #EXTINF:-1 group-title="Czech Republic",Smichov Railway Depot
 https://live.idnes.cz/slow/vytopna/playlist.m3u8
-#EXTINF:-1 group-title="Czech Republic",Kingdom of Railways
-https://live.idnes.cz/slow/kralovstvizeleznic/playlist.m3u8
 #EXTINF:-1 group-title="Czech Republic",Jaromer Railway Station
 https://live.idnes.cz/slow/jaromer_720p/manifest.m3u8
 #EXTINF:-1 group-title="Czech Republic",Kutna Hora Railway Station
@@ -131,9 +129,6 @@ https://corfulive.gr/Akron/Akron.m3u8
 #EXTINF:-1 group-title="Greece - Corfu",La Veranda
 https://corfulive.gr/laveranda/laveranda.m3u8
 
-#EXTINF:-1 group-title="Croatia" tvg-logo="https://i.imgur.com/AjlTHRZ.jpg",Jelsa
-https://cdn.livespotting.com/vpu/ggazg0ll/9itrcth2.m3u8
-
 #EXTINF:-1 group-title="Serbia",Belgrade 1 (Trg Republike)
 https://streamer.devnet.rs/hls/trgrepublike.m3u8
 #EXTINF:-1 group-title="Serbia",Belgrade 2 (Gazela)
@@ -147,24 +142,6 @@ https://streamer.devnet.rs/hls/pupina.m3u8
 
 #EXTINF:-1 group-title="Netherlands",Eernewoude
 https://5b8d2cbe62ad6.streamlock.net/live/eernewoude.stream/playlist.m3u8
-#EXTINF:-1 group-title="Netherlands",Scheveningen 1
-http://live.streamink.nl/live/sys1.stream/playlist.m3u8
-#EXTINF:-1 group-title="Netherlands",Scheveningen 2
-http://live.streamink.nl/live/sys2.stream/playlist.m3u8
-#EXTINF:-1 group-title="Netherlands",Scheveningen 3
-http://live.streamink.nl/live/sys3.stream/playlist.m3u8
-#EXTINF:-1 group-title="Netherlands",Scheveningen 4
-http://live.streamink.nl/live/sys4.stream/playlist.m3u8
-#EXTINF:-1 group-title="Netherlands",Scheveningen 5
-http://live.streamink.nl/live/sys5.stream/playlist.m3u8
-#EXTINF:-1 group-title="Netherlands",Scheveningen 7
-http://live.streamink.nl/live/sys7.stream/playlist.m3u8
-#EXTINF:-1 group-title="Netherlands",Scheveningen 8
-http://live.streamink.nl/live/sys8.stream/playlist.m3u8
-#EXTINF:-1 group-title="Netherlands",Scheveningen 9
-http://live.streamink.nl/live/sys11.stream/playlist.m3u8
-#EXTINF:-1 group-title="Netherlands",Scheveningen 10
-http://live.streamink.nl/live/sys19.stream/playlist.m3u8
 
 #EXTINF:-1 group-title="Luxembourg",Luxembourg 1
 http://live-edge.rtl.lu/cita/cita_a1/playlist.m3u8
@@ -185,34 +162,12 @@ http://live-edge.rtl.lu/cita/cita_a4/playlist.m3u8
 #EXTINF:-1 group-title="Luxembourg",Luxembourg 8
 http://live-edge.rtl.lu/cita/cita_a3/playlist.m3u8
 
-#EXTINF:-1 group-title="Europe - Other",Lithuania - Vilnius
-https://s1.dcdn.lt/live/vilnius.stream/playlist.m3u8
-#EXTINF:-1 group-title="Europe - Other",Ireland - Tralee
-http://cdn-004.whatsupcams.com/hls/ie_tralee01.m3u8
-#EXTINF:-1 group-title="Europe - Other",Spain - Duquesa
-https://cdn-003.whatsupcams.com/hls/es_duquesa01.m3u8
 #EXTINF:-1 group-title="Europe - Other",UK - Marwell Penguins
 http://stream.wildlifestreaming.io:1935/Marwell/marwell_penguin.stream/playlist.m3u8
 
 #EXTINF:-1 group-title="Francie - Paříž",Paris
 https://node0.surveillance-map.com/public/0310dd2a5f8f8d053f887810/hls/live/master.m3u8
 
-#EXTINF:-1 group-title="Ukraine",Kirovohrad 1
-http://webcam.shtorm.com/camera/CAM12/12.m3u8
-#EXTINF:-1 group-title="Ukraine",Kirovohrad 2
-http://webcam.shtorm.com/camera/CAM14/14.m3u8
-#EXTINF:-1 group-title="Ukraine",Kirovohrad 3
-http://webcam.shtorm.com/camera/CAM15/15.m3u8
-#EXTINF:-1 group-title="Ukraine",Kirovohrad 4
-http://webcam.shtorm.com/camera/CAM16/16.m3u8
-#EXTINF:-1 group-title="Ukraine",Kirovohrad 5
-http://webcam.shtorm.com/camera/CAM18/18.m3u8
-#EXTINF:-1 group-title="Ukraine",Kirovohrad 6
-http://webcam.shtorm.com/camera/CAM17/17.m3u8
-#EXTINF:-1 group-title="Ukraine",Stryi 1
-http://193.53.83.168/hls4/index.m3u8
-#EXTINF:-1 group-title="Ukraine",Stryi 2
-http://193.53.83.168/hls3/index.m3u8
 #EXTINF:-1 group-title="Ukraine",Simferopol 7
 http://iptv.media-ix.com:11375/cam01/index.m3u8
 
